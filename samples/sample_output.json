@@ -1,0 +1,529 @@
+{
+  "request": {
+    "prompt": "3-bed apartment, 2 floors",
+    "building_type": "apartment",
+    "bedrooms": 3,
+    "floors": 2
+  },
+  "layout": {
+    "footprint_width": 14.0,
+    "footprint_depth": 10.0,
+    "rooms": [
+      {
+        "id": "L1-entry",
+        "kind": "entry",
+        "level": 1,
+        "x": 0.0,
+        "y": 0.0,
+        "width": 3.0,
+        "depth": 2.0
+      },
+      {
+        "id": "L1-living",
+        "kind": "living",
+        "level": 1,
+        "x": 0.0,
+        "y": 2.0,
+        "width": 8.0,
+        "depth": 4.0
+      },
+      {
+        "id": "L1-kitchen",
+        "kind": "kitchen",
+        "level": 1,
+        "x": 8.0,
+        "y": 2.0,
+        "width": 6.0,
+        "depth": 4.0
+      },
+      {
+        "id": "L1-dining",
+        "kind": "dining",
+        "level": 1,
+        "x": 0.0,
+        "y": 6.0,
+        "width": 8.0,
+        "depth": 2.0
+      },
+      {
+        "id": "L1-bath",
+        "kind": "bathroom",
+        "level": 1,
+        "x": 8.0,
+        "y": 6.0,
+        "width": 3.0,
+        "depth": 2.0
+      },
+      {
+        "id": "L1-stairs",
+        "kind": "stairs",
+        "level": 1,
+        "x": 11.0,
+        "y": 6.0,
+        "width": 3.0,
+        "depth": 4.0
+      },
+      {
+        "id": "L1-utility",
+        "kind": "utility",
+        "level": 1,
+        "x": 0.0,
+        "y": 8.0,
+        "width": 11.0,
+        "depth": 2.0
+      },
+      {
+        "id": "L2-bed-1",
+        "kind": "bedroom",
+        "level": 2,
+        "x": 0.0,
+        "y": 0.0,
+        "width": 5.5,
+        "depth": 4.0
+      },
+      {
+        "id": "L2-bed-2",
+        "kind": "bedroom",
+        "level": 2,
+        "x": 5.5,
+        "y": 0.0,
+        "width": 5.5,
+        "depth": 4.0
+      },
+      {
+        "id": "L2-bed-3",
+        "kind": "bedroom",
+        "level": 2,
+        "x": 0.0,
+        "y": 7.0,
+        "width": 5.5,
+        "depth": 3.0
+      },
+      {
+        "id": "L2-hall",
+        "kind": "hall",
+        "level": 2,
+        "x": 0.0,
+        "y": 4.0,
+        "width": 8.0,
+        "depth": 3.0
+      },
+      {
+        "id": "L2-bath",
+        "kind": "bathroom",
+        "level": 2,
+        "x": 8.0,
+        "y": 4.0,
+        "width": 3.0,
+        "depth": 3.0
+      },
+      {
+        "id": "L2-stairs",
+        "kind": "stairs",
+        "level": 2,
+        "x": 11.0,
+        "y": 4.0,
+        "width": 3.0,
+        "depth": 6.0
+      }
+    ]
+  },
+  "structure": {
+    "walls": [
+      {
+        "id": "L1-ext-n",
+        "level": 1,
+        "role": "exterior",
+        "orientation": "horizontal",
+        "x": 0.0,
+        "y": 0.0,
+        "length": 14.0
+      },
+      {
+        "id": "L1-ext-s",
+        "level": 1,
+        "role": "exterior",
+        "orientation": "horizontal",
+        "x": 0.0,
+        "y": 10.0,
+        "length": 14.0
+      },
+      {
+        "id": "L1-ext-w",
+        "level": 1,
+        "role": "exterior",
+        "orientation": "vertical",
+        "x": 0.0,
+        "y": 0.0,
+        "length": 10.0
+      },
+      {
+        "id": "L1-ext-e",
+        "level": 1,
+        "role": "exterior",
+        "orientation": "vertical",
+        "x": 14.0,
+        "y": 0.0,
+        "length": 10.0
+      },
+      {
+        "id": "L2-ext-n",
+        "level": 2,
+        "role": "exterior",
+        "orientation": "horizontal",
+        "x": 0.0,
+        "y": 0.0,
+        "length": 14.0
+      },
+      {
+        "id": "L2-ext-s",
+        "level": 2,
+        "role": "exterior",
+        "orientation": "horizontal",
+        "x": 0.0,
+        "y": 10.0,
+        "length": 14.0
+      },
+      {
+        "id": "L2-ext-w",
+        "level": 2,
+        "role": "exterior",
+        "orientation": "vertical",
+        "x": 0.0,
+        "y": 0.0,
+        "length": 10.0
+      },
+      {
+        "id": "L2-ext-e",
+        "level": 2,
+        "role": "exterior",
+        "orientation": "vertical",
+        "x": 14.0,
+        "y": 0.0,
+        "length": 10.0
+      },
+      {
+        "id": "L1-entry-south",
+        "level": 1,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 0.0,
+        "y": 2.0,
+        "length": 3.0
+      },
+      {
+        "id": "L1-entry-east",
+        "level": 1,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 3.0,
+        "y": 0.0,
+        "length": 2.0
+      },
+      {
+        "id": "L1-living-south",
+        "level": 1,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 0.0,
+        "y": 6.0,
+        "length": 8.0
+      },
+      {
+        "id": "L1-living-east",
+        "level": 1,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 8.0,
+        "y": 2.0,
+        "length": 4.0
+      },
+      {
+        "id": "L1-kitchen-south",
+        "level": 1,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 8.0,
+        "y": 6.0,
+        "length": 6.0
+      },
+      {
+        "id": "L1-kitchen-east",
+        "level": 1,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 14.0,
+        "y": 2.0,
+        "length": 4.0
+      },
+      {
+        "id": "L1-dining-south",
+        "level": 1,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 0.0,
+        "y": 8.0,
+        "length": 8.0
+      },
+      {
+        "id": "L1-dining-east",
+        "level": 1,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 8.0,
+        "y": 6.0,
+        "length": 2.0
+      },
+      {
+        "id": "L1-bath-south",
+        "level": 1,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 8.0,
+        "y": 8.0,
+        "length": 3.0
+      },
+      {
+        "id": "L1-bath-east",
+        "level": 1,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 11.0,
+        "y": 6.0,
+        "length": 2.0
+      },
+      {
+        "id": "L1-stairs-south",
+        "level": 1,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 11.0,
+        "y": 10.0,
+        "length": 3.0
+      },
+      {
+        "id": "L1-stairs-east",
+        "level": 1,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 14.0,
+        "y": 6.0,
+        "length": 4.0
+      },
+      {
+        "id": "L1-utility-south",
+        "level": 1,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 0.0,
+        "y": 10.0,
+        "length": 11.0
+      },
+      {
+        "id": "L1-utility-east",
+        "level": 1,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 11.0,
+        "y": 8.0,
+        "length": 2.0
+      },
+      {
+        "id": "L2-bed-1-south",
+        "level": 2,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 0.0,
+        "y": 4.0,
+        "length": 5.5
+      },
+      {
+        "id": "L2-bed-1-east",
+        "level": 2,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 5.5,
+        "y": 0.0,
+        "length": 4.0
+      },
+      {
+        "id": "L2-bed-2-south",
+        "level": 2,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 5.5,
+        "y": 4.0,
+        "length": 5.5
+      },
+      {
+        "id": "L2-bed-2-east",
+        "level": 2,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 11.0,
+        "y": 0.0,
+        "length": 4.0
+      },
+      {
+        "id": "L2-bed-3-south",
+        "level": 2,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 0.0,
+        "y": 10.0,
+        "length": 5.5
+      },
+      {
+        "id": "L2-bed-3-east",
+        "level": 2,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 5.5,
+        "y": 7.0,
+        "length": 3.0
+      },
+      {
+        "id": "L2-hall-south",
+        "level": 2,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 0.0,
+        "y": 7.0,
+        "length": 8.0
+      },
+      {
+        "id": "L2-hall-east",
+        "level": 2,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 8.0,
+        "y": 4.0,
+        "length": 3.0
+      },
+      {
+        "id": "L2-bath-south",
+        "level": 2,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 8.0,
+        "y": 7.0,
+        "length": 3.0
+      },
+      {
+        "id": "L2-bath-east",
+        "level": 2,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 11.0,
+        "y": 4.0,
+        "length": 3.0
+      },
+      {
+        "id": "L2-stairs-south",
+        "level": 2,
+        "role": "partition",
+        "orientation": "horizontal",
+        "x": 11.0,
+        "y": 10.0,
+        "length": 3.0
+      },
+      {
+        "id": "L2-stairs-east",
+        "level": 2,
+        "role": "partition",
+        "orientation": "vertical",
+        "x": 14.0,
+        "y": 4.0,
+        "length": 6.0
+      }
+    ]
+  },
+  "mep": {
+    "elements": [
+      {
+        "id": "L1-entry-electrical",
+        "level": 1,
+        "system": "electrical",
+        "target_room_id": "L1-entry",
+        "x": 1.5,
+        "y": 1.0
+      },
+      {
+        "id": "L1-kitchen-plumbing",
+        "level": 1,
+        "system": "plumbing",
+        "target_room_id": "L1-kitchen",
+        "x": 11.0,
+        "y": 4.0
+      },
+      {
+        "id": "L1-bath-plumbing",
+        "level": 1,
+        "system": "plumbing",
+        "target_room_id": "L1-bath",
+        "x": 9.5,
+        "y": 7.0
+      },
+      {
+        "id": "L1-stairs-hvac",
+        "level": 1,
+        "system": "hvac",
+        "target_room_id": "L1-stairs",
+        "x": 12.5,
+        "y": 8.0
+      },
+      {
+        "id": "L1-utility-plumbing",
+        "level": 1,
+        "system": "plumbing",
+        "target_room_id": "L1-utility",
+        "x": 5.5,
+        "y": 9.0
+      },
+      {
+        "id": "L1-utility-hvac",
+        "level": 1,
+        "system": "hvac",
+        "target_room_id": "L1-utility",
+        "x": 5.5,
+        "y": 9.0
+      },
+      {
+        "id": "L2-hall-electrical",
+        "level": 2,
+        "system": "electrical",
+        "target_room_id": "L2-hall",
+        "x": 4.0,
+        "y": 5.5
+      },
+      {
+        "id": "L2-hall-hvac",
+        "level": 2,
+        "system": "hvac",
+        "target_room_id": "L2-hall",
+        "x": 4.0,
+        "y": 5.5
+      },
+      {
+        "id": "L2-bath-plumbing",
+        "level": 2,
+        "system": "plumbing",
+        "target_room_id": "L2-bath",
+        "x": 9.5,
+        "y": 5.5
+      },
+      {
+        "id": "L2-stairs-hvac",
+        "level": 2,
+        "system": "hvac",
+        "target_room_id": "L2-stairs",
+        "x": 12.5,
+        "y": 7.0
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "issues": []
+  }
+}

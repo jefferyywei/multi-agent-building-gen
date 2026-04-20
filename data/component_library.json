@@ -1,0 +1,41 @@
+{
+  "components": [
+    {
+      "name": "living_room_standard",
+      "category": "room",
+      "width": 8.0,
+      "depth": 4.0
+    },
+    {
+      "name": "kitchen_standard",
+      "category": "room",
+      "width": 4.0,
+      "depth": 4.0
+    },
+    {
+      "name": "bedroom_standard",
+      "category": "room",
+      "width": 4.0,
+      "depth": 4.0
+    },
+    {
+      "name": "bathroom_standard",
+      "category": "room",
+      "width": 3.0,
+      "depth": 2.0
+    },
+    {
+      "name": "stairs_compact",
+      "category": "circulation",
+      "width": 3.0,
+      "depth": 4.0
+    },
+    {
+      "name": "mep_core_small",
+      "category": "service",
+      "width": 2.0,
+      "depth": 2.0
+    }
+  ]
+}
+

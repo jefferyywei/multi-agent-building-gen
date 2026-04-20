@@ -1,0 +1,2 @@
+"""Minimal building layout prototype."""
+

@@ -25,3 +25,17 @@ Prototype requirements:
 - deterministic and simple
 - avoid overengineering
 - support a few example prompts
+
+Project structure:
+- `main.py` prints the final JSON only
+- `src/building_layout/schemas.py` contains the Pydantic models
+- `src/building_layout/agents/` contains the 5 agent steps
+- `src/building_layout/pipeline.py` runs the end-to-end flow
+- `data/component_library.json` is a tiny component catalog
+- `samples/sample_input.txt` and `samples/sample_output.json` show one pipeline path
+
+Run:
+```bash
+.venv/bin/python main.py
+.venv/bin/python main.py "2-bed townhouse, 2 floors"
+```
