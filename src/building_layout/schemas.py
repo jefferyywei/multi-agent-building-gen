@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from typing import Any
 from typing import Literal
 
 from pydantic import BaseModel, Field
@@ -30,10 +31,14 @@ class BuildingRequest(BaseModel):
 
 
 class Component(BaseModel):
+    id: str
+    ifc_type: str
     name: str
     category: str
-    width: float
-    depth: float
+    dimensions: dict[str, Any] | None = None
+    constraints: dict[str, Any] | None = None
+    tags: list[str] = Field(default_factory=list)
+    allowed_uses: list[str] = Field(default_factory=list)
 
 
 class ComponentLibrary(BaseModel):
@@ -83,6 +88,25 @@ class MepPlan(BaseModel):
     elements: list[MepElement]
 
 
+class ComponentAssignment(BaseModel):
+    target_id: str
+    component_id: str
+
+
+class OpeningAssignment(BaseModel):
+    opening_id: str
+    opening_type: Literal["door", "window"]
+    target_id: str
+    component_id: str
+
+
+class ComponentSelectionPlan(BaseModel):
+    room_assignments: list[ComponentAssignment]
+    wall_assignments: list[ComponentAssignment]
+    opening_assignments: list[OpeningAssignment]
+    mep_assignments: list[ComponentAssignment]
+
+
 class ValidationResult(BaseModel):
     valid: bool
     issues: list[str]
@@ -93,6 +117,7 @@ class PipelineResult(BaseModel):
     layout: LayoutPlan
     structure: StructurePlan
     mep: MepPlan
+    component_selection: ComponentSelectionPlan
     validation: ValidationResult
 
 
@@ -102,5 +127,5 @@ class DesignState(BaseModel):
     layout: LayoutPlan | None = None
     structure: StructurePlan | None = None
     mep: MepPlan | None = None
+    component_selection: ComponentSelectionPlan | None = None
     validation: ValidationResult | None = None
-

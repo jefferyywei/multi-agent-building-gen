@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import argparse
+import os
 import sys
 from pathlib import Path
 
@@ -13,12 +15,22 @@ if str(SRC) not in sys.path:
 from building_layout.pipeline import run_pipeline
 
 
-def load_prompt() -> str:
-    if len(sys.argv) > 1:
-        return " ".join(sys.argv[1:]).strip()
-    return DEFAULT_PROMPT
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("prompt", nargs="?", default=DEFAULT_PROMPT)
+    parser.add_argument("--use-llm", action="store_true")
+    parser.add_argument("--model")
+    return parser.parse_args()
+
+
+def main() -> None:
+    args = parse_args()
+    if args.model:
+        os.environ["OLLAMA_MODEL"] = args.model
+
+    result = run_pipeline(args.prompt, use_llm=args.use_llm)
+    print(result.model_dump_json(indent=2))
 
 
 if __name__ == "__main__":
-    result = run_pipeline(load_prompt())
-    print(result.model_dump_json(indent=2))
+    main()

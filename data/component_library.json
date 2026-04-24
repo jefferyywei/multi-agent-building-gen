@@ -1,41 +1,245 @@
 {
   "components": [
     {
-      "name": "living_room_standard",
-      "category": "room",
-      "width": 8.0,
-      "depth": 4.0
+      "id": "space_living_standard",
+      "category": "spaces",
+      "ifc_type": "IfcSpace",
+      "name": "Living Room",
+      "dimensions": {
+        "default_width_m": 8.0,
+        "default_depth_m": 4.0,
+        "min_area_sqm": 24.0
+      },
+      "tags": ["space", "day_use", "shared"],
+      "allowed_uses": ["apartment", "townhouse"]
     },
     {
-      "name": "kitchen_standard",
-      "category": "room",
-      "width": 4.0,
-      "depth": 4.0
+      "id": "space_kitchen_standard",
+      "category": "spaces",
+      "ifc_type": "IfcSpace",
+      "name": "Kitchen",
+      "dimensions": {
+        "default_width_m": 4.0,
+        "default_depth_m": 4.0,
+        "min_area_sqm": 12.0
+      },
+      "tags": ["space", "wet", "service"],
+      "allowed_uses": ["apartment", "townhouse"]
     },
     {
-      "name": "bedroom_standard",
-      "category": "room",
-      "width": 4.0,
-      "depth": 4.0
+      "id": "space_bedroom_standard",
+      "category": "spaces",
+      "ifc_type": "IfcSpace",
+      "name": "Bedroom",
+      "dimensions": {
+        "default_width_m": 4.0,
+        "default_depth_m": 4.0,
+        "min_area_sqm": 10.0
+      },
+      "tags": ["space", "private", "sleeping"],
+      "allowed_uses": ["apartment", "townhouse"]
     },
     {
-      "name": "bathroom_standard",
-      "category": "room",
-      "width": 3.0,
-      "depth": 2.0
+      "id": "space_bathroom_standard",
+      "category": "spaces",
+      "ifc_type": "IfcSpace",
+      "name": "Bathroom",
+      "dimensions": {
+        "default_width_m": 3.0,
+        "default_depth_m": 2.0,
+        "min_area_sqm": 4.0
+      },
+      "tags": ["space", "wet", "private"],
+      "allowed_uses": ["apartment", "townhouse"]
     },
     {
-      "name": "stairs_compact",
-      "category": "circulation",
-      "width": 3.0,
-      "depth": 4.0
+      "id": "space_entry_standard",
+      "category": "spaces",
+      "ifc_type": "IfcSpace",
+      "name": "Entry",
+      "dimensions": {
+        "default_width_m": 3.0,
+        "default_depth_m": 2.0,
+        "min_area_sqm": 4.0
+      },
+      "tags": ["space", "circulation", "arrival"],
+      "allowed_uses": ["apartment", "townhouse"]
     },
     {
-      "name": "mep_core_small",
-      "category": "service",
-      "width": 2.0,
-      "depth": 2.0
+      "id": "space_hall_standard",
+      "category": "spaces",
+      "ifc_type": "IfcSpace",
+      "name": "Hall",
+      "dimensions": {
+        "default_width_m": 8.0,
+        "default_depth_m": 3.0,
+        "min_clear_width_m": 1.2
+      },
+      "tags": ["space", "circulation"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "space_utility_standard",
+      "category": "spaces",
+      "ifc_type": "IfcSpace",
+      "name": "Utility",
+      "dimensions": {
+        "default_width_m": 2.0,
+        "default_depth_m": 2.0,
+        "min_area_sqm": 3.0
+      },
+      "tags": ["space", "service", "mep"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "wall_exterior_basic",
+      "category": "walls",
+      "ifc_type": "IfcWallStandardCase",
+      "name": "Exterior Wall",
+      "dimensions": {
+        "default_thickness_m": 0.3,
+        "default_height_m": 3.0
+      },
+      "tags": ["envelope", "load_bearing", "exterior"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "wall_partition_basic",
+      "category": "walls",
+      "ifc_type": "IfcWallStandardCase",
+      "name": "Partition Wall",
+      "dimensions": {
+        "default_thickness_m": 0.15,
+        "default_height_m": 3.0
+      },
+      "tags": ["interior", "partition"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "door_entry_single",
+      "category": "doors",
+      "ifc_type": "IfcDoor",
+      "name": "Entry Door",
+      "dimensions": {
+        "width_m": 1.0,
+        "height_m": 2.1
+      },
+      "tags": ["door", "entry", "exterior"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "door_interior_single",
+      "category": "doors",
+      "ifc_type": "IfcDoor",
+      "name": "Interior Door",
+      "dimensions": {
+        "width_m": 0.9,
+        "height_m": 2.1
+      },
+      "tags": ["door", "interior"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "window_standard_residential",
+      "category": "windows",
+      "ifc_type": "IfcWindow",
+      "name": "Residential Window",
+      "dimensions": {
+        "width_m": 1.5,
+        "height_m": 1.2,
+        "sill_height_m": 0.9
+      },
+      "tags": ["window", "daylight", "natural_ventilation"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "stair_compact_residential",
+      "category": "stairs",
+      "ifc_type": "IfcStair",
+      "name": "Compact Residential Stair",
+      "dimensions": {
+        "width_m": 3.0,
+        "depth_m": 4.0,
+        "serves_floors": 2
+      },
+      "tags": ["stairs", "circulation", "vertical"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "mep_plumbing_core_small",
+      "category": "mep",
+      "ifc_type": "IfcFlowTerminal",
+      "name": "Small Plumbing Core",
+      "dimensions": {
+        "default_zone_width_m": 2.0,
+        "default_zone_depth_m": 2.0
+      },
+      "tags": ["mep", "plumbing", "wet_core"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "mep_electrical_panel_residential",
+      "category": "mep",
+      "ifc_type": "IfcElectricDistributionBoard",
+      "name": "Residential Electrical Panel",
+      "dimensions": {
+        "default_width_m": 0.8,
+        "default_depth_m": 0.2
+      },
+      "tags": ["mep", "electrical", "service"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "mep_hvac_distribution_small",
+      "category": "mep",
+      "ifc_type": "IfcFlowSegment",
+      "name": "Small HVAC Distribution Zone",
+      "dimensions": {
+        "default_zone_width_m": 1.0,
+        "default_zone_depth_m": 1.0
+      },
+      "tags": ["mep", "hvac", "distribution"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "rule_residential_bedroom_count",
+      "category": "rules",
+      "ifc_type": "IfcConstraint",
+      "name": "Requested Bedroom Count",
+      "constraints": {
+        "type": "count_match",
+        "target": "bedroom",
+        "source": "prompt"
+      },
+      "tags": ["rule", "program", "validation"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "rule_multi_floor_stair_required",
+      "category": "rules",
+      "ifc_type": "IfcConstraint",
+      "name": "Stair Required for Multi-floor Layouts",
+      "constraints": {
+        "type": "conditional_presence",
+        "condition": "floors > 1",
+        "target": "stairs",
+        "minimum_count": 1
+      },
+      "tags": ["rule", "circulation", "validation"],
+      "allowed_uses": ["apartment", "townhouse"]
+    },
+    {
+      "id": "rule_space_within_footprint",
+      "category": "rules",
+      "ifc_type": "IfcConstraint",
+      "name": "Rooms Must Fit Footprint",
+      "constraints": {
+        "type": "boundary_check",
+        "target": "room",
+        "boundary": "footprint"
+      },
+      "tags": ["rule", "geometry", "validation"],
+      "allowed_uses": ["apartment", "townhouse"]
     }
   ]
 }
-

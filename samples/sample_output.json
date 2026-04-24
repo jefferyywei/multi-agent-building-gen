@@ -522,6 +522,362 @@
       }
     ]
   },
+  "component_selection": {
+    "room_assignments": [
+      {
+        "target_id": "L1-entry",
+        "component_id": "space_entry_standard"
+      },
+      {
+        "target_id": "L1-living",
+        "component_id": "space_living_standard"
+      },
+      {
+        "target_id": "L1-kitchen",
+        "component_id": "space_kitchen_standard"
+      },
+      {
+        "target_id": "L1-dining",
+        "component_id": "space_living_standard"
+      },
+      {
+        "target_id": "L1-bath",
+        "component_id": "space_bathroom_standard"
+      },
+      {
+        "target_id": "L1-utility",
+        "component_id": "space_utility_standard"
+      },
+      {
+        "target_id": "L2-bed-1",
+        "component_id": "space_bedroom_standard"
+      },
+      {
+        "target_id": "L2-bed-2",
+        "component_id": "space_bedroom_standard"
+      },
+      {
+        "target_id": "L2-bed-3",
+        "component_id": "space_bedroom_standard"
+      },
+      {
+        "target_id": "L2-hall",
+        "component_id": "space_hall_standard"
+      },
+      {
+        "target_id": "L2-bath",
+        "component_id": "space_bathroom_standard"
+      }
+    ],
+    "wall_assignments": [
+      {
+        "target_id": "L1-ext-n",
+        "component_id": "wall_exterior_basic"
+      },
+      {
+        "target_id": "L1-ext-s",
+        "component_id": "wall_exterior_basic"
+      },
+      {
+        "target_id": "L1-ext-w",
+        "component_id": "wall_exterior_basic"
+      },
+      {
+        "target_id": "L1-ext-e",
+        "component_id": "wall_exterior_basic"
+      },
+      {
+        "target_id": "L2-ext-n",
+        "component_id": "wall_exterior_basic"
+      },
+      {
+        "target_id": "L2-ext-s",
+        "component_id": "wall_exterior_basic"
+      },
+      {
+        "target_id": "L2-ext-w",
+        "component_id": "wall_exterior_basic"
+      },
+      {
+        "target_id": "L2-ext-e",
+        "component_id": "wall_exterior_basic"
+      },
+      {
+        "target_id": "L1-entry-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-entry-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-living-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-living-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-kitchen-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-kitchen-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-dining-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-dining-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-bath-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-bath-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-stairs-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-stairs-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-utility-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L1-utility-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-bed-1-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-bed-1-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-bed-2-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-bed-2-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-bed-3-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-bed-3-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-hall-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-hall-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-bath-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-bath-east",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-stairs-south",
+        "component_id": "wall_partition_basic"
+      },
+      {
+        "target_id": "L2-stairs-east",
+        "component_id": "wall_partition_basic"
+      }
+    ],
+    "opening_assignments": [
+      {
+        "opening_id": "L1-entry-door",
+        "opening_type": "door",
+        "target_id": "L1-entry",
+        "component_id": "door_entry_single"
+      },
+      {
+        "opening_id": "L1-living-door",
+        "opening_type": "door",
+        "target_id": "L1-living",
+        "component_id": "door_interior_single"
+      },
+      {
+        "opening_id": "L1-living-window",
+        "opening_type": "window",
+        "target_id": "L1-living",
+        "component_id": "window_standard_residential"
+      },
+      {
+        "opening_id": "L1-kitchen-door",
+        "opening_type": "door",
+        "target_id": "L1-kitchen",
+        "component_id": "door_interior_single"
+      },
+      {
+        "opening_id": "L1-kitchen-window",
+        "opening_type": "window",
+        "target_id": "L1-kitchen",
+        "component_id": "window_standard_residential"
+      },
+      {
+        "opening_id": "L1-dining-door",
+        "opening_type": "door",
+        "target_id": "L1-dining",
+        "component_id": "door_interior_single"
+      },
+      {
+        "opening_id": "L1-dining-window",
+        "opening_type": "window",
+        "target_id": "L1-dining",
+        "component_id": "window_standard_residential"
+      },
+      {
+        "opening_id": "L1-bath-door",
+        "opening_type": "door",
+        "target_id": "L1-bath",
+        "component_id": "door_interior_single"
+      },
+      {
+        "opening_id": "L1-bath-window",
+        "opening_type": "window",
+        "target_id": "L1-bath",
+        "component_id": "window_standard_residential"
+      },
+      {
+        "opening_id": "L1-stairs-door",
+        "opening_type": "door",
+        "target_id": "L1-stairs",
+        "component_id": "door_interior_single"
+      },
+      {
+        "opening_id": "L1-utility-door",
+        "opening_type": "door",
+        "target_id": "L1-utility",
+        "component_id": "door_interior_single"
+      },
+      {
+        "opening_id": "L2-bed-1-door",
+        "opening_type": "door",
+        "target_id": "L2-bed-1",
+        "component_id": "door_interior_single"
+      },
+      {
+        "opening_id": "L2-bed-1-window",
+        "opening_type": "window",
+        "target_id": "L2-bed-1",
+        "component_id": "window_standard_residential"
+      },
+      {
+        "opening_id": "L2-bed-2-door",
+        "opening_type": "door",
+        "target_id": "L2-bed-2",
+        "component_id": "door_interior_single"
+      },
+      {
+        "opening_id": "L2-bed-2-window",
+        "opening_type": "window",
+        "target_id": "L2-bed-2",
+        "component_id": "window_standard_residential"
+      },
+      {
+        "opening_id": "L2-bed-3-door",
+        "opening_type": "door",
+        "target_id": "L2-bed-3",
+        "component_id": "door_interior_single"
+      },
+      {
+        "opening_id": "L2-bed-3-window",
+        "opening_type": "window",
+        "target_id": "L2-bed-3",
+        "component_id": "window_standard_residential"
+      },
+      {
+        "opening_id": "L2-hall-door",
+        "opening_type": "door",
+        "target_id": "L2-hall",
+        "component_id": "door_interior_single"
+      },
+      {
+        "opening_id": "L2-bath-door",
+        "opening_type": "door",
+        "target_id": "L2-bath",
+        "component_id": "door_interior_single"
+      },
+      {
+        "opening_id": "L2-bath-window",
+        "opening_type": "window",
+        "target_id": "L2-bath",
+        "component_id": "window_standard_residential"
+      },
+      {
+        "opening_id": "L2-stairs-door",
+        "opening_type": "door",
+        "target_id": "L2-stairs",
+        "component_id": "door_interior_single"
+      }
+    ],
+    "mep_assignments": [
+      {
+        "target_id": "L1-entry-electrical",
+        "component_id": "mep_electrical_panel_residential"
+      },
+      {
+        "target_id": "L1-kitchen-plumbing",
+        "component_id": "mep_plumbing_core_small"
+      },
+      {
+        "target_id": "L1-bath-plumbing",
+        "component_id": "mep_plumbing_core_small"
+      },
+      {
+        "target_id": "L1-stairs-hvac",
+        "component_id": "mep_hvac_distribution_small"
+      },
+      {
+        "target_id": "L1-utility-plumbing",
+        "component_id": "mep_plumbing_core_small"
+      },
+      {
+        "target_id": "L1-utility-hvac",
+        "component_id": "mep_hvac_distribution_small"
+      },
+      {
+        "target_id": "L2-hall-electrical",
+        "component_id": "mep_electrical_panel_residential"
+      },
+      {
+        "target_id": "L2-hall-hvac",
+        "component_id": "mep_hvac_distribution_small"
+      },
+      {
+        "target_id": "L2-bath-plumbing",
+        "component_id": "mep_plumbing_core_small"
+      },
+      {
+        "target_id": "L2-stairs-hvac",
+        "component_id": "mep_hvac_distribution_small"
+      }
+    ]
+  },
   "validation": {
     "valid": true,
     "issues": []
